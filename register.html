@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-logo">
+        <a href="index.html" >
+            <div class="logo-icon"></div> <a href="#">CINEMA</a>
+        </a>
+        </div>
+        <nav class="header-nav">
+            <ul>
+                <li><a href="film.html">Название</a></li>
+                <li><a href="#">Акции</a></li>
+                <li><a href="mesta.html">Расписание</a></li>
+                <li><a href="#">О кинотеатре</a></li>
+                <li><a href="#">Контакты</a></li>
+                <li><a href="profile.html">Личный кабинет</a></li>
+            </ul>
+        </nav>
+        <div class="header-user">
+            <a href="login.html" class="btn-login">Вход</a>
+        </div>
+    </header>
+
+
+    <main class="main-content register-page">
+        <h2 class="auth-title">ВВЕДИТЕ ДАННЫЕ ДЛЯ РЕГИСТРАЦИИ</h2>
+        
+        <form class="auth-form register-form">
+            <div class="input-group">
+                <label for="reg-username" class="input-label">ПРИДУМАЙТЕ ЛОГИН</label>
+                <input type="text" id="reg-username" class="auth-input">
+            </div>
+
+            <div class="input-group">
+                <label for="reg-password" class="input-label">ВВЕДИТЕ ПАРОЛЬ</label>
+                <input type="password" id="reg-password" class="auth-input">
+            </div>
+
+            <div class="input-group">
+                <label for="reg-password-repeat" class="input-label">ПОВТОРИТЕ ПАРОЛЬ</label>
+                <input type="password" id="reg-password-repeat" class="auth-input">
+            </div>
+
+            <div class="auth-buttons-single">
+                <a href="profile.html" class="auth-btn btn-register-link">РЕГИСТРАЦИЯ</a>
+            </div>
+        </form>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-links">
+            <div class="footer-column">
+                <a href="#" class="black-text">Кинотеатр</a>
+                <a href="#" class="black-text">Реклама</a>
+                <a href="#" class="black-text">Акции</a>
+                <a href="#" class="black-text">Вакансии</a>
+            </div>
+            <div class="footer-column">
+                <a href="#" class="black-text">Личный кабинет</a>
+            </div>
+        </div>
+        <div class="footer-contact">
+            <p class="black-text">Контакты</p>
+            <img src="Rectangle 12.png" alt="Карта" class="map">
+            <p class="black-text">8(999)444-22-11</p>
+        </div>
+    </footer>
+
+</body>
+</html>

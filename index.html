@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная страница</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-logo">
+        <a href="i" >
+            <div class="logo-icon"></div> <a href="#">CINEMA</a>
+        </a>
+        </div>
+        <nav class="header-nav">
+            <ul>
+                <li><a href="film.html">Название</a></li>
+                <li><a href="#">Акции</a></li>
+                <li><a href="mesta.html">Расписание</a></li>
+                <li><a href="#">О кинотеатре</a></li>
+                <li><a href="#">Контакты</a></li>
+                <li><a href="profile.html">Личный кабинет</a></li>
+            </ul>
+        </nav>
+        <div class="header-user">
+            <a href="login.html" class="btn-login">Вход</a>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <h2 class="section-title">ГЛАВНЫЕ СЕАНСЫ</h2>
+
+        <section class="current-movie-rotator">
+            <button class="arrow left-arrow"><</button>
+            <div class="movie-card-lg">
+                <img src="potter.jpg" alt="ГАРРИ ПОТТЕР И УЗНИК АЗКАБАНА" class="movie-poster-lg">
+                
+            </div>
+            <button class="arrow right-arrow">></button>
+        </section>
+
+        <section class="schedule-section">
+            <h2 class="section-title">РАСПИСАНИЕ СЕАНСОВ</h2>
+            
+            <div class="schedule-navigation">
+                <button class="date-nav-btn selected">ИЮНЬ</button>
+                <button class="date-nav-btn arrow-btn-small">‹</button>
+                <button class="date-nav-btn selected">20 ИЮНЯ <br> ПЯТНИЦА</button>
+                <button class="date-nav-btn">21 ИЮНЯ <br> СУББОТА</button>
+                <button class="date-nav-btn">22 ИЮНЯ <br> ВОСКРЕСЕНЬЕ</button>
+                <button class="date-nav-btn arrow-btn-small">›</button>
+            </div>
+
+            <div class="schedule-list">
+                <div class="movie-card-sm">
+                    <img src="razrmirov.jpg" alt="РАЗРУШИТЕЛЬ МИРОВ" class="movie-poster-sm">
+                    <div class="movie-info-sm">
+                        <h3 class="movie-title-sm">РАЗРУШИТЕЛЬ МИРОВ</h3>
+                        <p class="movie-genre">Фантастика</p>
+                        <p class="movie-duration">Экшен</p>
+                    </div>
+                </div>
+
+                <div class="movie-card-sm">
+                    <img src="auvgust.jpg" alt="АВГУСТ" class="movie-poster-sm">
+                    <div class="movie-info-sm">
+                        <h3 class="movie-title-sm">АВГУСТ</h3>
+                        <p class="movie-genre">Триллер</p>
+                        <p class="movie-duration">Драма</p>
+                    </div>
+                </div>
+
+                <div class="movie-card-sm">
+                    <img src="obman.jpg" alt="ИЛЛЮЗИЯ ОБМАНА 3" class="movie-poster-sm">
+                    <div class="movie-info-sm">
+                        <h3 class="movie-title-sm">ИЛЛЮЗИЯ</h3>
+                        <p class="movie-genre">Криминал</p>
+                        <p class="movie-duration">Триллер</p>
+                    </div>
+                </div>
+
+                <div class="movie-card-sm">
+                    <img src="potter.jpg" alt="ГАРРИ ПОТТЕР И УЗНИК АЗКАБАНА" class="movie-poster-sm">
+                    <div class="movie-info-sm">
+                        <h3 class="movie-title-sm">ГАРРИ ПОТТЕР И УЗНИК АЗКАБАНА</h3>
+                        <p class="movie-genre">Детский</p>
+                        <p class="movie-duration">Фантазия</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="premieres-section">
+            <h2 class="section-title">СКОРЫЕ ПРЕМЬЕРЫ</h2>
+            <div class="premieres-list">
+                <button class="arrow left-arrow-sm">‹</button>
+                <div class="premiere-card">
+                    <img src="chel.jpg" alt="БЕГУЩИЙ ЧЕЛОВЕК" class="premiere-poster">
+                </div>
+                <div class="premiere-card">
+                    <img src="zveri.jpg" alt="ЗВЕРОПОЛИС" class="premiere-poster">                 
+                </div>
+                <div class="premiere-card">
+                    <img src="ono.jpg" alt="ОНО" class="premiere-poster">
+                    <p class="premiere-subtitle"></p>
+                </div>
+                <button class="arrow right-arrow-sm">›</button>
+            </div>
+        </section>
+<h2 class="section-title">СПЕЦПРЕДЛОЖЕНИЯ</h2>
+        <section class="banners">
+            <div class="banner">
+                <img src="deti.jpg" alt="Кино детям - бесплатно" class="banners-img">
+                <p class="banner-text">Кино детям - бесплатно</p>
+            </div>
+            <div class="banner">
+                <img src="aecpushkin.jpg" alt="Пушкинская карта" class="banners-img">
+                <p class="banner-text">Пушкинская карта</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-links">
+            <div class="footer-column">
+                <a href="#" class="black-text">Кинотеатр</a>
+                <a href="#" class="black-text">Реклама</a>
+                <a href="#" class="black-text">Акции</a>
+                <a href="#" class="black-text">Вакансии</a>
+            </div>
+            <div class="footer-column">
+                <a href="#" class="black-text">Личный кабинет</a>
+            </div>
+        </div>
+        <div class="footer-contact">
+            <p class="black-text">Контакты</p>
+            <img src="Rectangle 12.png" alt="Карта" class="map">
+            <p class="black-text">8(999)444-22-11</p>
+        </div>
+    </footer>
+
+</body>
+</html>
